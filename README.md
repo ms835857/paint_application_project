@@ -82,3 +82,9 @@ The row-major byte offset is `Y * CANVAS_W + X`. The last cell `(79, 31)` is at 
 | Member 3 | Bresenham line and triangle |
 | Member 4 | Rectangles and midpoint circle |
 | Member 5 | Flood fill, file I/O, report and testing |
+
+## Project guide
+
+[Project brief](PRD.md) · [Run locally](docs/RUNBOOK.md) · [Architecture](docs/ARCHITECTURE.md) · [Review status](PROJECT_STATUS.md)
+
+![Read input → Draw a shape → Save the canvas](docs/media/workflow.png)
